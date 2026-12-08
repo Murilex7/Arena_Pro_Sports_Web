@@ -1,0 +1,343 @@
+/* =====================================================================
+   ESTILOS GERAIS — ARENA PRO SPORTS (css/estilos.css)
+====================================================================== */
+* {
+    box-sizing: border-box;
+}
+/* Aqui eu mudei a cor da página para um design mais moderno e esportivo*/
+body.pagina-catalogo {
+    margin: 0;
+    padding: 0 16px;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background-color: #0a49a7;
+    color: #ec9f57;
+    line-height: 1.5;
+}
+/* Deixei os textos do site centralizados para uma melhor estética e leitura */
+#conteudo-principal {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 36px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #CBD5E1;
+    margin: 24px auto;
+}
+
+/* =====================================================================
+   CABEÇALHO, BANNER COM GRADIENTE E RODAPÉ
+====================================================================== */
+#cabecalho-principal {
+    max-width: 1120px;
+    margin: 24px auto;
+    text-align: center;
+}
+/* Aqui eu adicionei um banner com gradiente para destacar informações importantes */
+.banner {
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #FFFFFF;
+    padding: 24px;
+    border-radius: 10px;
+    margin-bottom: 28px;
+    transition: transform 0.25s ease;
+}
+
+.banner:hover {
+    transform: translateY(-2px);
+}
+
+#rodape-principal {
+    max-width: 1120px;
+    margin: 32px auto 16px;
+    text-align: center;
+    color: #475569;
+}
+
+/* =====================================================================
+   SEÇÃO 1: LISTAS E GLOSSÁRIO
+====================================================================== */
+/* Aqui eu estilizei as listas e o glossário para uma aparência mais organizada */
+.lista-categorias,
+.lista-ranking,
+.glossario-tecnico {
+    background-color: #fae8d3;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    padding: 18px 24px;
+}
+
+.lista-categorias li,
+.lista-ranking li {
+    margin-bottom: 6px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+/* Adicionei uma animação de hover para as listas, tornando a interação mais dinâmica */
+.lista-ranking li:hover {
+    transform: translateX(4px);
+    color: #0056b3;
+}
+
+.sublista-categorias {
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+.glossario-tecnico dt {
+    margin-top: 12px;
+    color: #0F172A;
+}
+
+.glossario-tecnico dt:first-child {
+    margin-top: 0;
+}
+
+.glossario-tecnico dd {
+    margin-left: 16px;
+    margin-top: 4px;
+    color: #334155;
+}
+
+/* =====================================================================
+   SEÇÃO 2 E 3: TABELAS DE PRODUTOS E SUPRIMENTOS
+====================================================================== */
+/* Aqui eu estilizei as tabelas para uma aparência mais limpa */
+.tabela-produtos,
+.tabela-suprimentos-pai,
+.tabela-fornecedores-filha {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+.tabela-produtos caption,
+.tabela-suprimentos-pai caption {
+    margin-bottom: 10px;
+    text-align: left;
+    color: #0F172A;
+}
+
+.tabela-produtos th,
+.tabela-produtos td,
+.tabela-suprimentos-pai th,
+.tabela-suprimentos-pai td,
+.tabela-fornecedores-filha th,
+.tabela-fornecedores-filha td {
+    border: 1px solid #94A3B8;
+    padding: 10px;
+}
+/* Adicionei cores de fundo diferentes para os cabeçalhos das tabelas, melhorando a distinção visual */
+.tabela-produtos thead tr {
+    background-color: #0F172A;
+    color: #FFFFFF;
+}
+
+.tabela-produtos tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.tabela-produtos tbody tr:hover {
+    background-color: #F1F5F9;
+}
+
+.celula-categoria {
+    background-color: #E2E8F0;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.tabela-suprimentos-pai thead tr {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+}
+
+.tabela-fornecedores-filha thead tr {
+    background-color: #475569;
+    color: #FFFFFF;
+}
+
+.tabela-fornecedores-filha tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+/* =====================================================================
+   ANIMAÇÃO (@keyframes) E INTERAÇÕES (:hover, transition, translate)
+====================================================================== */
+
+/* AQui eu adicionei a animação de pulsar para elementos em destaque */
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.destaque-pulsar {
+    display: inline-block;
+    animation: pulsar 2s infinite ease-in-out;
+}
+
+/* =====================================================================
+   SEÇÃO 4: FORMULÁRIO DE CADASTRO E BOTÕES
+====================================================================== */
+/* Aqui eu estilizei o formulário de cadastro para uma aparência mais limpa e moderna */
+.formulario-cadastro {
+    background-color: #FFFFFF;
+    padding: 22px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+
+.grupo-campos {
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 18px;
+}
+
+.grupo-campos legend {
+    font-weight: 600;
+    color: #0F172A;
+    padding: 0 8px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.campo-form label {
+    font-weight: 500;
+    color: #1E293B;
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    padding: 9px 11px;
+    border: 1px solid #94A3B8;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.15);
+}
+
+.linha-dupla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.grupo-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 4px;
+}
+
+.opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+/* Aqui eu estilizei os botões para uma aparência mais moderna e interativa */
+button,
+.btn-enviar,
+.btn-limpar {
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-enviar {
+    background-color: #0056b3;
+    color: #FFFFFF;
+}
+
+.btn-enviar:hover {
+    background-color: #ff0055;
+    transform: translateY(-3px);
+}
+
+.btn-limpar {
+    background-color: #E2E8F0;
+    color: #1E293B;
+}
+
+.btn-limpar:hover {
+    background-color: #CBD5E1;
+    transform: translateY(-3px);
+}
+
+/* =====================================================================
+   COMPONENTE MODAL (CENTRALIZAÇÃO COM TRANSLATE)
+====================================================================== */
+
+/* Aqui eu criei um modal centralizado para exibir informações importantes */
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    padding: 24px;
+    z-index: 1000;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.2);
+}
+
+/* =====================================================================
+   RESPONSIVIDADE PARA TELAS MENORES
+====================================================================== */
+/* Aqui eu adicionei responsividade para telas menores, garantindo que o layout se adapte a qualquer dispositivos móveis */
+@media (max-width: 768px) {
+    body.pagina-catalogo {
+        padding: 0 10px;
+    }
+
+    .tabela-produtos,
+    .tabela-suprimentos-pai,
+    .tabela-fornecedores-filha {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .acoes-formulario {
+        flex-direction: column-reverse;
+    }
+
+    .acoes-formulario button {
+        width: 100%;
+    }
+}
